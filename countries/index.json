@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-06-10",
+  "countries": [
+    {
+      "slug": "bolivia",
+      "country": "Bolivia",
+      "iso2": "BO",
+      "iso3": "BOL",
+      "callingCode": "+591",
+      "timeZones": [
+        "America/La_Paz"
+      ],
+      "json": "https://raw.githubusercontent.com/Fonable/international-calling-data/main/countries/bolivia.json",
+      "markdown": "https://github.com/Fonable/international-calling-data/blob/main/countries/bolivia.md",
+      "fonableGuide": "https://fonable.io/country-codes/bolivia"
+    },
+    {
+      "slug": "netherlands",
+      "country": "Netherlands",
+      "iso2": "NL",
+      "iso3": "NLD",
+      "callingCode": "+31",
+      "timeZones": [
+        "Europe/Amsterdam"
+      ],
+      "json": "https://raw.githubusercontent.com/Fonable/international-calling-data/main/countries/netherlands.json",
+      "markdown": "https://github.com/Fonable/international-calling-data/blob/main/countries/netherlands.md",
+      "fonableGuide": "https://fonable.io/country-codes/netherlands"
+    },
+    {
+      "slug": "poland",
+      "country": "Poland",
+      "iso2": "PL",
+      "iso3": "POL",
+      "callingCode": "+48",
+      "timeZones": [
+        "Europe/Warsaw"
+      ],
+      "json": "https://raw.githubusercontent.com/Fonable/international-calling-data/main/countries/poland.json",
+      "markdown": "https://github.com/Fonable/international-calling-data/blob/main/countries/poland.md",
+      "fonableGuide": "https://fonable.io/country-codes/poland"
+    },
+    {
+      "slug": "romania",
+      "country": "Romania",
+      "iso2": "RO",
+      "iso3": "ROU",
+      "callingCode": "+40",
+      "timeZones": [
+        "Europe/Bucharest"
+      ],
+      "json": "https://raw.githubusercontent.com/Fonable/international-calling-data/main/countries/romania.json",
+      "markdown": "https://github.com/Fonable/international-calling-data/blob/main/countries/romania.md",
+      "fonableGuide": "https://fonable.io/country-codes/romania"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/country-calling.schema.json",
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-06-10",
+  "slug": "bolivia",
+  "country": "Bolivia",
+  "iso2": "BO",
+  "iso3": "BOL",
+  "region": "South America",
+  "capital": "Sucre",
+  "callingCode": "+591",
+  "numberingPlan": {
+    "nationalSignificantNumberLengths": [8],
+    "trunkPrefix": null,
+    "landlineExample": "2 123 4567",
+    "mobileExample": "7 123 4567",
+    "internationalLandlineExample": "+591 2 123 4567",
+    "internationalMobileExample": "+591 7 123 4567",
+    "mobilePrefixes": ["5", "6", "7"],
+    "notes": "Landlines use geographic zones 2, 3, and 4. Bolivia does not use a domestic trunk prefix in the national number."
+  },
+  "timeZones": [
+    {
+      "id": "America/La_Paz",
+      "observesDaylightSavingTime": false
+    }
+  ],
+  "cities": [
+    { "name": "La Paz", "areaCode": "2", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "El Alto", "areaCode": "2", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Oruro", "areaCode": "2", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Potosi", "areaCode": "2", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Santa Cruz de la Sierra", "areaCode": "3", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Trinidad", "areaCode": "3", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Cobija", "areaCode": "3", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Cochabamba", "areaCode": "4", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Sucre", "areaCode": "4", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" },
+    { "name": "Tarija", "areaCode": "4", "areaCodeScope": "geographic-zone", "timeZone": "America/La_Paz", "fonableGuide": "https://fonable.io/country-codes/bolivia" }
+  ],
+  "links": {
+    "fonableGuide": "https://fonable.io/country-codes/bolivia",
+    "fonableRates": "https://fonable.io/rates",
+    "fonableDialer": "https://fonable.io/phone",
+    "fonableCountryCodes": "https://fonable.io/country-codes",
+    "fonableLlms": "https://fonable.io/llms.txt"
+  },
+  "sources": [
+    { "name": "ITU-T E.164 assigned country codes", "organization": "International Telecommunication Union", "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/t-sp-e.164d-2016-pdf-e.pdf" },
+    { "name": "Telecommunications sector regulations, including the numbering plan", "organization": "Bolivia Autoridad de Regulacion y Fiscalizacion de Telecomunicaciones y Transportes", "url": "https://www.att.gob.bo/en/normativa-sector-telecomunicaciones-urf" },
+    { "name": "IANA Time Zone Database", "organization": "Internet Assigned Numbers Authority", "url": "https://www.iana.org/time-zones" }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/country-calling.schema.json",
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-06-10",
+  "slug": "romania",
+  "country": "Romania",
+  "iso2": "RO",
+  "iso3": "ROU",
+  "region": "Europe",
+  "capital": "Bucharest",
+  "callingCode": "+40",
+  "numberingPlan": {
+    "nationalSignificantNumberLengths": [9],
+    "trunkPrefix": "0",
+    "landlineExample": "021 234 5678",
+    "mobileExample": "0721 234 567",
+    "internationalLandlineExample": "+40 21 234 5678",
+    "internationalMobileExample": "+40 721 234 567",
+    "mobilePrefixes": ["7"],
+    "notes": "Remove the domestic trunk prefix 0 before adding +40. Romanian mobile numbers commonly begin 07 domestically and +40 7 internationally."
+  },
+  "timeZones": [
+    {
+      "id": "Europe/Bucharest",
+      "observesDaylightSavingTime": true
+    }
+  ],
+  "cities": [
+    { "name": "Bucharest", "areaCode": "21", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Cluj-Napoca", "areaCode": "264", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Timisoara", "areaCode": "256", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Iasi", "areaCode": "232", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Constanta", "areaCode": "241", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Craiova", "areaCode": "251", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Brasov", "areaCode": "268", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Galati", "areaCode": "236", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Oradea", "areaCode": "259", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" },
+    { "name": "Sibiu", "areaCode": "269", "areaCodeScope": "city", "timeZone": "Europe/Bucharest", "fonableGuide": "https://fonable.io/country-codes/romania" }
+  ],
+  "links": {
+    "fonableGuide": "https://fonable.io/country-codes/romania",
+    "fonableRates": "https://fonable.io/rates",
+    "fonableDialer": "https://fonable.io/phone",
+    "fonableCountryCodes": "https://fonable.io/country-codes",
+    "fonableLlms": "https://fonable.io/llms.txt"
+  },
+  "sources": [
+    { "name": "ITU-T E.164 assigned country codes", "organization": "International Telecommunication Union", "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/t-sp-e.164d-2016-pdf-e.pdf" },
+    { "name": "National numbering plan", "organization": "National Authority for Management and Regulation in Communications (ANCOM)", "url": "https://www.ancom.ro/reglementare-ro/numerotatie-ro/planul-national-de-numerotatie-2/" },
+    { "name": "E.164 numbering presentation", "organization": "National Authority for Management and Regulation in Communications (ANCOM)", "url": "https://www.ancom.ro/ancom_6785" },
+    { "name": "IANA Time Zone Database", "organization": "Internet Assigned Numbers Authority", "url": "https://www.iana.org/time-zones" }
+  ]
+}

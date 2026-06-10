@@ -1,0 +1,17 @@
+{
+  "name": "@fonable/international-calling-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sourced country calling codes, number formats, city prefixes, time zones, and Fonable guide links.",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "generate:check": "node scripts/generate.mjs --check",
+    "validate": "node scripts/validate.mjs",
+    "check": "node scripts/validate.mjs && node scripts/generate.mjs --check"
+  },
+  "packageManager": "pnpm@10.12.1",
+  "engines": {
+    "node": ">=20"
+  }
+}

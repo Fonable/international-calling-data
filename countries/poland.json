@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/country-calling.schema.json",
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-06-10",
+  "slug": "poland",
+  "country": "Poland",
+  "iso2": "PL",
+  "iso3": "POL",
+  "region": "Europe",
+  "capital": "Warsaw",
+  "callingCode": "+48",
+  "numberingPlan": {
+    "nationalSignificantNumberLengths": [9],
+    "trunkPrefix": null,
+    "landlineExample": "22 123 45 67",
+    "mobileExample": "512 345 678",
+    "internationalLandlineExample": "+48 22 123 45 67",
+    "internationalMobileExample": "+48 512 345 678",
+    "mobilePrefixes": [],
+    "notes": "Poland uses a closed 9-digit national numbering plan. Geographic area codes remain part of the national number, and there is no domestic trunk prefix to remove."
+  },
+  "timeZones": [
+    {
+      "id": "Europe/Warsaw",
+      "observesDaylightSavingTime": true
+    }
+  ],
+  "cities": [
+    { "name": "Warsaw", "areaCode": "22", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Krakow", "areaCode": "12", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Katowice", "areaCode": "32", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Lodz", "areaCode": "42", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Gdansk / Gdynia / Sopot", "areaCode": "58", "areaCodeScope": "metro-area", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Poznan", "areaCode": "61", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Wroclaw", "areaCode": "71", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Lublin", "areaCode": "81", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Bialystok", "areaCode": "85", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" },
+    { "name": "Szczecin", "areaCode": "91", "areaCodeScope": "city", "timeZone": "Europe/Warsaw", "fonableGuide": "https://fonable.io/country-codes/poland" }
+  ],
+  "links": {
+    "fonableGuide": "https://fonable.io/country-codes/poland",
+    "fonableRates": "https://fonable.io/rates",
+    "fonableDialer": "https://fonable.io/phone",
+    "fonableCountryCodes": "https://fonable.io/country-codes",
+    "fonableLlms": "https://fonable.io/llms.txt"
+  },
+  "sources": [
+    { "name": "ITU-T E.164 assigned country codes", "organization": "International Telecommunication Union", "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/t-sp-e.164d-2016-pdf-e.pdf" },
+    { "name": "National numbering plan", "organization": "Government of Poland", "url": "https://eli.gov.pl/api/acts/DU/2023/145/text.html" },
+    { "name": "Numbering resources", "organization": "Office of Electronic Communications (UKE)", "url": "https://numeracja.uke.gov.pl/en" },
+    { "name": "IANA Time Zone Database", "organization": "Internet Assigned Numbers Authority", "url": "https://www.iana.org/time-zones" }
+  ]
+}

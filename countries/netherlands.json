@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/country-calling.schema.json",
+  "schemaVersion": "1.0.0",
+  "lastVerified": "2026-06-10",
+  "slug": "netherlands",
+  "country": "Netherlands",
+  "iso2": "NL",
+  "iso3": "NLD",
+  "region": "Europe",
+  "capital": "Amsterdam",
+  "callingCode": "+31",
+  "numberingPlan": {
+    "nationalSignificantNumberLengths": [9],
+    "trunkPrefix": "0",
+    "landlineExample": "020 123 4567",
+    "mobileExample": "06 12345678",
+    "internationalLandlineExample": "+31 20 123 4567",
+    "internationalMobileExample": "+31 6 12345678",
+    "mobilePrefixes": ["6"],
+    "notes": "Remove the domestic trunk prefix 0 before adding +31. Dutch landlines use geographic area codes; mobile numbers use 6 after the country calling code."
+  },
+  "timeZones": [
+    {
+      "id": "Europe/Amsterdam",
+      "observesDaylightSavingTime": true
+    }
+  ],
+  "cities": [
+    { "name": "Amsterdam", "areaCode": "20", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Rotterdam", "areaCode": "10", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "The Hague", "areaCode": "70", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Utrecht", "areaCode": "30", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Eindhoven", "areaCode": "40", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Groningen", "areaCode": "50", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Haarlem", "areaCode": "23", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Leiden", "areaCode": "71", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" },
+    { "name": "Maastricht", "areaCode": "43", "areaCodeScope": "city", "timeZone": "Europe/Amsterdam", "fonableGuide": "https://fonable.io/country-codes/netherlands" }
+  ],
+  "links": {
+    "fonableGuide": "https://fonable.io/country-codes/netherlands",
+    "fonableRates": "https://fonable.io/rates",
+    "fonableDialer": "https://fonable.io/phone",
+    "fonableCountryCodes": "https://fonable.io/country-codes",
+    "fonableLlms": "https://fonable.io/llms.txt"
+  },
+  "sources": [
+    { "name": "ITU-T E.164 assigned country codes", "organization": "International Telecommunication Union", "url": "https://www.itu.int/dms_pub/itu-t/opb/sp/t-sp-e.164d-2016-pdf-e.pdf" },
+    { "name": "Types of telephone numbers", "organization": "Government of the Netherlands", "url": "https://www.rijksoverheid.nl/vraag-en-antwoord/telecommunicatie/soorten-telefoonnummers" },
+    { "name": "IANA Time Zone Database", "organization": "Internet Assigned Numbers Authority", "url": "https://www.iana.org/time-zones" }
+  ]
+}

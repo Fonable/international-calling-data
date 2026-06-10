@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Fonable/international-calling-data/main/schema/country-calling.schema.json",
+  "title": "Fonable international calling country record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "lastVerified",
+    "slug",
+    "country",
+    "iso2",
+    "iso3",
+    "region",
+    "capital",
+    "callingCode",
+    "numberingPlan",
+    "timeZones",
+    "cities",
+    "links",
+    "sources"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "lastVerified": { "type": "string", "format": "date" },
+    "slug": { "type": "string", "pattern": "^[a-z]+(?:-[a-z]+)*$" },
+    "country": { "type": "string", "minLength": 2 },
+    "iso2": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "iso3": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "region": { "type": "string", "minLength": 2 },
+    "capital": { "type": "string", "minLength": 2 },
+    "callingCode": { "type": "string", "pattern": "^\\+[1-9][0-9]{0,2}$" },
+    "numberingPlan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nationalSignificantNumberLengths",
+        "trunkPrefix",
+        "landlineExample",
+        "mobileExample",
+        "internationalLandlineExample",
+        "internationalMobileExample",
+        "mobilePrefixes",
+        "notes"
+      ],
+      "properties": {
+        "nationalSignificantNumberLengths": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "integer", "minimum": 4, "maximum": 15 }
+        },
+        "trunkPrefix": { "type": ["string", "null"] },
+        "landlineExample": { "type": "string", "minLength": 3 },
+        "mobileExample": { "type": "string", "minLength": 3 },
+        "internationalLandlineExample": { "type": "string", "pattern": "^\\+" },
+        "internationalMobileExample": { "type": "string", "pattern": "^\\+" },
+        "mobilePrefixes": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[0-9]+$" }
+        },
+        "notes": { "type": "string", "minLength": 20 }
+      }
+    },
+    "timeZones": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "observesDaylightSavingTime"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z_+-]+(?:/[A-Za-z0-9_+-]+)+$" },
+          "observesDaylightSavingTime": { "type": "boolean" }
+        }
+      }
+    },
+    "cities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "areaCode", "areaCodeScope", "timeZone", "fonableGuide"],
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "areaCode": { "type": "string", "pattern": "^[0-9]+$" },
+          "areaCodeScope": { "enum": ["city", "metro-area", "geographic-zone"] },
+          "timeZone": { "type": "string" },
+          "fonableGuide": { "type": "string", "format": "uri", "pattern": "^https://fonable\\.io/" }
+        }
+      }
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fonableGuide", "fonableRates", "fonableDialer", "fonableCountryCodes", "fonableLlms"],
+      "properties": {
+        "fonableGuide": { "type": "string", "format": "uri" },
+        "fonableRates": { "type": "string", "format": "uri" },
+        "fonableDialer": { "type": "string", "format": "uri" },
+        "fonableCountryCodes": { "type": "string", "format": "uri" },
+        "fonableLlms": { "type": "string", "format": "uri" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "organization", "url"],
+        "properties": {
+          "name": { "type": "string", "minLength": 3 },
+          "organization": { "type": "string", "minLength": 3 },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    }
+  }
+}
